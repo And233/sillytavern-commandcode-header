@@ -1,5 +1,5 @@
-import { eventSource, event_types, extension_settings, saveSettingsDebounced } from '../../../../script.js';
-import { getContext } from '../../../extensions.js';
+import { eventSource, event_types, saveSettingsDebounced } from '../../../../script.js';
+import { extension_settings, getContext } from '../../../extensions.js';
 import { yaml } from '../../../../lib.js';
 import {
     SESSION_HEADER,

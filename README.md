@@ -92,7 +92,7 @@ npm install
 npm test
 ```
 
-测试覆盖 UUID 生成、合法值校验、Custom Headers 的解析与合并、三种会话模式的存储行为，以及连续请求和切换聊天的端到端头注入。
+测试覆盖 UUID 生成、合法值校验、Custom Headers 的解析与合并、三种会话模式的存储行为、连续请求和切换聊天的端到端头注入，以及按 SillyTavern 的 `script.js` / `scripts/extensions.js` 导出结构加载 `index.js` 的入口冒烟。
 
 ## 文件
 
