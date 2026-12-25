@@ -1,0 +1,13 @@
+{
+  "name": "sillytavern-commandcode-header",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SillyTavern extension that injects a stable per-chat CommandCode-Session-Id header into Custom OpenAI-compatible chat completion requests.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.0"
+  }
+}

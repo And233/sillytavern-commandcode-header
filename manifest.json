@@ -1,0 +1,12 @@
+{
+    "display_name": "Command Code Session Header",
+    "version": "1.0.0",
+    "author": "SillyTavern Command Code Header contributors",
+    "homePage": "https://commandcode.ai/docs/provider#session-id",
+    "description": "Injects a stable per-chat CommandCode-Session-Id header into Custom (OpenAI-compatible) Chat Completion requests for Command Code's Provider API. Supports per-chat, random and manual session modes.",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css"
+}
